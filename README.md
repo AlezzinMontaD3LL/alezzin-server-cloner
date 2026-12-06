@@ -136,7 +136,7 @@ alezzin-server-cloner/
 ├─ requirements.txt
 ├─ config.example.json
 └─ docs/
-   ├─ banner.svg
+   ├─ banner-alezzin.svg
    └─ terminal.png
 ```
 
